@@ -1,0 +1,41 @@
+<html>
+<head>
+<title>Catalogue Generator</title>
+</head>
+
+<body>
+
+<h2>Catalogue Generator</h2>
+
+<form action="/preview" method="post">
+
+<h3>Select Brand</h3>
+
+{% for brand in brands %}
+<input type="checkbox" name="brand" value="{{brand}}"> {{brand}} <br>
+{% endfor %}
+
+<br>
+
+<h3>Price Range</h3>
+
+Min Price:
+<input type="number" name="min_price">
+
+Max Price:
+<input type="number" name="max_price">
+
+<br><br>
+
+<h3>Search Product</h3>
+
+<input type="text" name="product_search">
+
+<br><br>
+
+<button type="submit">Preview Products</button>
+
+</form>
+
+</body>
+</html>
